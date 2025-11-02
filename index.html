@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Todo — LocalStorage</title>
+  <link rel="stylesheet" href="todo.css" />
+</head>
+<body>
+  <main class="app" id="app">
+    <header>
+      <h1>Todo — LocalStorage</h1>
+      <div class="small">Saved in browser</div>
+    </header>
+
+    <section class="card" aria-labelledby="todoHeading">
+      <h2 id="todoHeading" class="sr-only">Todo app</h2>
+
+      <form id="addForm" aria-label="Add todo">
+        <input id="taskInput" type="text" placeholder="Add a new task..." autocomplete="off" required />
+        <button class="primary" type="submit">Add</button>
+      </form>
+
+      <ul id="todoList" class="todo-list" aria-live="polite"></ul>
+
+      <div class="row utilities">
+        <div class="small" id="remaining">0 items</div>
+        <div class="controls">
+          <button id="clearCompleted" class="ghost" type="button">Clear completed</button>
+          <button id="clearAll" class="ghost" type="button">Clear all</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Optional: paste this footer if you want a link to docs inside the page -->
+    <!--
+    <footer style="margin-top:20px;text-align:center;font-size:0.9rem;">
+      <a href="README.md">Documentation → README.md</a>
+    </footer>
+    -->
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
